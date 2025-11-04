@@ -1,0 +1,14 @@
+C:\Users\Alex\source\repos\InteraccionApi_JSON_Placeholder\InteraccionApi_JSON_Placeholder\bin\Debug\net9.0\InteraccionApi_JSON_Placeholder.exe
+C:\Users\Alex\source\repos\InteraccionApi_JSON_Placeholder\InteraccionApi_JSON_Placeholder\bin\Debug\net9.0\InteraccionApi_JSON_Placeholder.deps.json
+C:\Users\Alex\source\repos\InteraccionApi_JSON_Placeholder\InteraccionApi_JSON_Placeholder\bin\Debug\net9.0\InteraccionApi_JSON_Placeholder.runtimeconfig.json
+C:\Users\Alex\source\repos\InteraccionApi_JSON_Placeholder\InteraccionApi_JSON_Placeholder\bin\Debug\net9.0\InteraccionApi_JSON_Placeholder.dll
+C:\Users\Alex\source\repos\InteraccionApi_JSON_Placeholder\InteraccionApi_JSON_Placeholder\bin\Debug\net9.0\InteraccionApi_JSON_Placeholder.pdb
+C:\Users\Alex\source\repos\InteraccionApi_JSON_Placeholder\InteraccionApi_JSON_Placeholder\obj\Debug\net9.0\InteraccionApi_JSON_Placeholder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alex\source\repos\InteraccionApi_JSON_Placeholder\InteraccionApi_JSON_Placeholder\obj\Debug\net9.0\InteraccionApi_JSON_Placeholder.AssemblyInfoInputs.cache
+C:\Users\Alex\source\repos\InteraccionApi_JSON_Placeholder\InteraccionApi_JSON_Placeholder\obj\Debug\net9.0\InteraccionApi_JSON_Placeholder.AssemblyInfo.cs
+C:\Users\Alex\source\repos\InteraccionApi_JSON_Placeholder\InteraccionApi_JSON_Placeholder\obj\Debug\net9.0\InteraccionApi_JSON_Placeholder.csproj.CoreCompileInputs.cache
+C:\Users\Alex\source\repos\InteraccionApi_JSON_Placeholder\InteraccionApi_JSON_Placeholder\obj\Debug\net9.0\InteraccionApi_JSON_Placeholder.dll
+C:\Users\Alex\source\repos\InteraccionApi_JSON_Placeholder\InteraccionApi_JSON_Placeholder\obj\Debug\net9.0\refint\InteraccionApi_JSON_Placeholder.dll
+C:\Users\Alex\source\repos\InteraccionApi_JSON_Placeholder\InteraccionApi_JSON_Placeholder\obj\Debug\net9.0\InteraccionApi_JSON_Placeholder.pdb
+C:\Users\Alex\source\repos\InteraccionApi_JSON_Placeholder\InteraccionApi_JSON_Placeholder\obj\Debug\net9.0\InteraccionApi_JSON_Placeholder.genruntimeconfig.cache
+C:\Users\Alex\source\repos\InteraccionApi_JSON_Placeholder\InteraccionApi_JSON_Placeholder\obj\Debug\net9.0\ref\InteraccionApi_JSON_Placeholder.dll

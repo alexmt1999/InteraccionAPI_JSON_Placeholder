@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "InteraccionApi_JSON_Placeholder/1.0.0": {
+        "runtime": {
+          "InteraccionApi_JSON_Placeholder.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "InteraccionApi_JSON_Placeholder/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
