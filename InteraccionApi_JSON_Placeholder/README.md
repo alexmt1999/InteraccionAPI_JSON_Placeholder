@@ -45,8 +45,11 @@ InteraccionApi_JSON_Placeholder
 ## 📋 Ejemplo de salida
 
 Titulos de los primeros 10 Posts:
+
 Post Nº1. Id: 1
+
 Title: sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+
 Body: quia et suscipit…
 
 
@@ -62,5 +65,6 @@ También se incluye una alternativa comentada usando GetFromJsonAsync<T>() para 
 ## 👨‍💻 Autor
 
 Desarrollado por alexmt1999.
+
 
 
